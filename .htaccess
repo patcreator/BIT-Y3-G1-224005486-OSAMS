@@ -1,0 +1,14 @@
+# Protect project root if Apache DocumentRoot is pointed above `public/`
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct HTTP access to protected internal directories and dotfiles
+    RewriteRule ^(app|config|database|routes|storage)(/|$) - [F,L]
+    RewriteRule ^\.env - [F,L]
+
+    # Forward everything else cleanly into `public/`
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L,QSA]
+</IfModule>
