@@ -1,5 +1,5 @@
 /* ============================================================================
- * ONLINE SCHOOL ALUMNI MANAGEMENT SYSTEM — Strict Custom CSS3 Design System
+ * ONLINE SCHOOL ALUMNI MANAGEMENT SYSTEM - Strict Custom CSS3 Design System
  * Project Owner: NSHIMIYIMANA PATRICK (Reg No: 224005486, Project No: 85)
  * Plain CSS3 with CSS Custom Properties (Zero CSS Frameworks)
  * ========================================================================== */
@@ -1474,7 +1474,7 @@ textarea.form-control {
     display: flex;
     flex-direction: column;
     box-shadow: var(--shadow-lg);
-    overflow: hidden;
+    overflow:auto !important;
 }
 
 .modal-header {
@@ -1647,4 +1647,7 @@ textarea.form-control {
     .form-grid {
         grid-template-columns: 1fr;
     }
+}
+.text-center{
+    text-align: center;
 }

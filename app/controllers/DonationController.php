@@ -98,7 +98,7 @@ class DonationController extends Controller
         }
 
         $this->view('donations/manage_show', [
-            'pageTitle'     => 'Donation Record — ' . ($donation['reference_code'] ?: '#' . $donation['donation_id']),
+            'pageTitle'     => 'Donation Record - ' . ($donation['reference_code'] ?: '#' . $donation['donation_id']),
             'breadcrumbs'   => [
                 ['label' => 'Donation Management', 'url' => $prefix],
                 ['label' => $donation['reference_code'] ?: '#' . $donation['donation_id']],
@@ -159,7 +159,7 @@ class DonationController extends Controller
         if (!empty($alumni['user_id'])) {
             (new Notification())->notifyUser(
                 (int) $alumni['user_id'],
-                'Official Donation Record Added — ' . ($created['reference_code'] ?? '#' . $donationId),
+                'Official Donation Record Added - ' . ($created['reference_code'] ?? '#' . $donationId),
                 "A contribution of {$formattedAmount} toward '{$event['title']}' has been officially recorded on your alumni profile.",
                 'success',
                 '/portal/donations',

@@ -6,7 +6,7 @@ namespace App\Models;
 use App\Core\Model;
 
 /**
- * ActivityLog Model (`activity_logs` — Strictly Append-Only Audit Trail)
+ * ActivityLog Model (`activity_logs` - Strictly Append-Only Audit Trail)
  * Note: Intentionally exposes NO update() or delete() methods.
  */
 class ActivityLog extends Model

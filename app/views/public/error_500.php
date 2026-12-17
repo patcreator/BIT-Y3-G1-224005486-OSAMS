@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Service Notice — Online School Alumni Management System</title>
+    <title>Service Notice - Online School Alumni Management System</title>
     <link rel="stylesheet" href="<?= e(asset('css/fontawesome.min.css')) ?>">
     <link rel="stylesheet" href="<?= e(asset('css/style.css')) ?>">
 </head>

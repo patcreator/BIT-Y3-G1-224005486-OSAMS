@@ -6,7 +6,7 @@
                     <i class="fa-solid fa-chalkboard-user"></i>
                 </div>
                 <h1>Register as Staff</h1>
-                <p>For authorized school staff members — Subject to Administrator verification</p>
+                <p>For authorized school staff members - Subject to Administrator verification</p>
             </div>
 
             <div class="auth-card-body">

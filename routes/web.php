@@ -24,7 +24,7 @@ use App\Middleware\RoleMiddleware;
 /** @var Router $router */
 
 /* ============================================================================
- * 1. PUBLIC WEBSITE ROUTES (Visitors — No Authentication Required)
+ * 1. PUBLIC WEBSITE ROUTES (Visitors - No Authentication Required)
  * ========================================================================== */
 $router->get('/', [PublicController::class, 'home']);
 $router->get('/about', [PublicController::class, 'about']);

@@ -1,7 +1,7 @@
 <div class="page-header-row">
     <div>
         <h1>Donation Management</h1>
-        <p>Record official alumni contributions linked to school events (manual institutional ledger — no external payment gateway processing).</p>
+        <p>Record official alumni contributions linked to school events (manual institutional ledger - no external payment gateway processing).</p>
     </div>
     <div style="display:flex; gap:0.65rem;">
         <a href="<?= e(url($routePrefix . '/export?' . http_build_query($filters))) ?>" class="btn btn-outline">
@@ -150,10 +150,10 @@
                 <div class="form-group">
                     <label class="form-label">Select Alumnus *</label>
                     <select name="alumni_id" class="form-control" required>
-                        <option value="">— Choose Alumnus —</option>
+                        <option value="">- Choose Alumnus -</option>
                         <?php foreach ($alumniOptions as $ao): ?>
                             <option value="<?= (int) $ao['alumni_id'] ?>">
-                                <?= e($ao['full_name']) ?> — Class of <?= (int) $ao['graduation_year'] ?> (<?= e($ao['course']) ?>)
+                                <?= e($ao['full_name']) ?> - Class of <?= (int) $ao['graduation_year'] ?> (<?= e($ao['course']) ?>)
                             </option>
                         <?php endforeach; ?>
                     </select>
@@ -161,7 +161,7 @@
                 <div class="form-group">
                     <label class="form-label">Select Linked School Event *</label>
                     <select name="event_id" class="form-control" required>
-                        <option value="">— Choose Event —</option>
+                        <option value="">- Choose Event -</option>
                         <?php foreach ($eventOptions as $eo): ?>
                             <option value="<?= (int) $eo['event_id'] ?>">
                                 <?= e($eo['title']) ?> (<?= e(format_date($eo['event_date'])) ?>)

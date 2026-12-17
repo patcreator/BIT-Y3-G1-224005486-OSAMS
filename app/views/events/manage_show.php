@@ -1,6 +1,6 @@
 <div class="page-header-row">
     <div>
-        <h1>Edit Event — <?= e($event['title']) ?></h1>
+        <h1>Edit Event - <?= e($event['title']) ?></h1>
         <p>Event ID #<?= (int) $event['event_id'] ?> · Created <?= e(format_date($event['created_at'])) ?></p>
     </div>
     <a href="<?= e(url($routePrefix)) ?>" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> Back to Events</a>

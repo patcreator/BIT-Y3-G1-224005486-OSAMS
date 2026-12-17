@@ -1,6 +1,6 @@
 <div class="page-header-row">
     <div>
-        <h1>Edit Donation — <?= e($donation['reference_code'] ?: '#' . $donation['donation_id']) ?></h1>
+        <h1>Edit Donation - <?= e($donation['reference_code'] ?: '#' . $donation['donation_id']) ?></h1>
         <p>Recorded by <?= e($donation['recorded_by_name'] ?? 'System') ?> on <?= e(format_datetime($donation['created_at'])) ?></p>
     </div>
     <a href="<?= e(url($routePrefix)) ?>" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> Back to Donations</a>

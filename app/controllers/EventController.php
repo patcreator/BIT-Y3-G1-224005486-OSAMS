@@ -113,7 +113,7 @@ class EventController extends Controller
         }
 
         $this->view('events/manage_show', [
-            'pageTitle'   => 'Edit Event — ' . $event['title'],
+            'pageTitle'   => 'Edit Event - ' . $event['title'],
             'breadcrumbs' => [
                 ['label' => 'Event Management', 'url' => $prefix],
                 ['label' => $event['title']],

@@ -14,7 +14,7 @@ $contactAddress = $appSettings['contact_address'] ?? 'KN 5 Rd, Kacyiru, Kigali, 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="<?= e(csrf_token()) ?>">
-    <title><?= e(($pageTitle ?? 'Welcome') . ' — ' . $schoolName) ?></title>
+    <title><?= e(($pageTitle ?? 'Welcome') . ' - ' . $schoolName) ?></title>
     <link rel="stylesheet" href="<?= e(asset('css/fontawesome.min.css')) ?>">
     <link rel="stylesheet" href="<?= e(asset('css/style.css')) ?>">
     <?php if (preg_match('/^#[0-9A-Fa-f]{6}$/', $accentColor) && strtoupper($accentColor) !== '#3B82F6'): ?>
@@ -123,20 +123,10 @@ $contactAddress = $appSettings['contact_address'] ?? 'KN 5 Rd, Kacyiru, Kigali, 
                     <li><a href="<?= e(url('/forgot-password')) ?>"><i class="fa-solid fa-angle-right"></i> Password Recovery</a></li>
                 </ul>
             </div>
-
-            <div class="footer-col">
-                <h4>Alumni Office</h4>
-                <ul class="footer-links" style="font-size:0.88rem;">
-                    <li><i class="fa-solid fa-location-dot" style="width:18px; color:#60A5FA;"></i> <?= e($contactAddress) ?></li>
-                    <li><i class="fa-solid fa-phone" style="width:18px; color:#60A5FA;"></i> <?= e($contactPhone) ?></li>
-                    <li><i class="fa-solid fa-envelope" style="width:18px; color:#60A5FA;"></i> <?= e($contactEmail) ?></li>
-                </ul>
-            </div>
         </div>
 
-        <div class="footer-bottom">
-            <div>&copy; <?= date('Y') ?> <?= e($schoolName) ?> — <?= e($systemName) ?>. All rights reserved.</div>
-            <div>Project #85 · Developed by NSHIMIYIMANA PATRICK (Reg: 224005486)</div>
+        <div class="footer-bottom text-center">
+            <div>&copy; <?= date('Y') ?> <?= e($schoolName) ?> - <?= e($systemName) ?>. All rights reserved by NSHIMIYIMANA PATRICK.</div>
         </div>
     </div>
 </footer>

@@ -369,7 +369,7 @@ class AuthController extends Controller
             $notifModel = new Notification();
             $notifModel->notifyAdmins(
                 'Pending Staff Registration Requires Approval',
-                "{$data['full_name']} ({$data['position']} — {$data['department']}) submitted a staff registration request.",
+                "{$data['full_name']} ({$data['position']} - {$data['department']}) submitted a staff registration request.",
                 'warning',
                 '/admin/staff?status=pending'
             );

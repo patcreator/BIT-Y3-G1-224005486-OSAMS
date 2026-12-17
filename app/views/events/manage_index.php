@@ -172,7 +172,7 @@
                 </div>
                 <div class="form-group">
                     <label class="form-label">Venue / Location *</label>
-                    <input type="text" name="venue" class="form-control" value="<?= e(old('venue')) ?>" placeholder="e.g. Main School Campus — Innovation Hall" required>
+                    <input type="text" name="venue" class="form-control" value="<?= e(old('venue')) ?>" placeholder="e.g. Main School Campus - Innovation Hall" required>
                 </div>
                 <div class="form-group">
                     <label class="form-label">Full Description *</label>

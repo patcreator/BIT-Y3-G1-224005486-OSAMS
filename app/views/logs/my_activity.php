@@ -26,7 +26,7 @@
                             <td class="text-small" style="white-space:nowrap;"><?= e(format_datetime($l['created_at'])) ?></td>
                             <td><span class="badge badge-navy"><?= e($l['module']) ?></span></td>
                             <td class="text-small"><?= e($l['description']) ?></td>
-                            <td class="text-small text-muted"><?= e($l['ip_address'] ?? '—') ?></td>
+                            <td class="text-small text-muted"><?= e($l['ip_address'] ?? '-') ?></td>
                         </tr>
                     <?php endforeach; ?>
                 </tbody>
@@ -53,7 +53,7 @@
                         <tr>
                             <td class="text-small"><?= e(format_datetime($lg['created_at'])) ?></td>
                             <td><span class="badge badge-<?= e($lg['status']) ?>"><?= e($lg['status']) ?></span></td>
-                            <td class="text-small text-muted"><?= e($lg['ip_address'] ?? '—') ?></td>
+                            <td class="text-small text-muted"><?= e($lg['ip_address'] ?? '-') ?></td>
                         </tr>
                     <?php endforeach; ?>
                 </tbody>

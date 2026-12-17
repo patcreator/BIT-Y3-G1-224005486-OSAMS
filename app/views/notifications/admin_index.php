@@ -31,7 +31,7 @@
                 <div class="form-group" id="specificUserGroup" style="display:none;">
                     <label class="form-label">Select Recipient User *</label>
                     <select name="specific_user" class="form-control">
-                        <option value="">— Select User —</option>
+                        <option value="">- Select User -</option>
                         <?php foreach ($users as $u): ?>
                             <option value="<?= (int) $u['user_id'] ?>"><?= e($u['full_name']) ?> (@<?= e($u['username']) ?> · <?= e($u['role']) ?>)</option>
                         <?php endforeach; ?>

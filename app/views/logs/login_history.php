@@ -74,8 +74,8 @@
                             <?php endif; ?>
                         </td>
                         <td><span class="badge badge-<?= e($r['status']) ?>"><?= e($r['status']) ?></span></td>
-                        <td class="text-small text-muted"><?= e($r['failure_reason'] ?: '—') ?></td>
-                        <td class="text-small"><code><?= e($r['ip_address'] ?? '—') ?></code></td>
+                        <td class="text-small text-muted"><?= e($r['failure_reason'] ?: '-') ?></td>
+                        <td class="text-small"><code><?= e($r['ip_address'] ?? '-') ?></code></td>
                         <td class="text-small text-muted"><?= e(mb_strimwidth((string) ($r['user_agent'] ?? ''), 0, 58, '...')) ?></td>
                     </tr>
                 <?php endforeach; ?>

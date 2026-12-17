@@ -209,7 +209,7 @@ function format_money(float|string|int $amount): string
 function format_datetime(?string $dt, string $format = 'M j, Y · H:i'): string
 {
     if ($dt === null || $dt === '') {
-        return '—';
+        return '-';
     }
     $ts = strtotime($dt);
     return $ts ? date($format, $ts) : $dt;
@@ -218,7 +218,7 @@ function format_datetime(?string $dt, string $format = 'M j, Y · H:i'): string
 function format_date(?string $dt, string $format = 'M j, Y'): string
 {
     if ($dt === null || $dt === '') {
-        return '—';
+        return '-';
     }
     $ts = strtotime($dt);
     return $ts ? date($format, $ts) : $dt;

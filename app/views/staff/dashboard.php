@@ -1,6 +1,6 @@
 <div class="page-header-row">
     <div>
-        <h1>Staff Workspace — <?= e($authUser['full_name'] ?? 'Staff Member') ?></h1>
+        <h1>Staff Workspace - <?= e($authUser['full_name'] ?? 'Staff Member') ?></h1>
         <p>
             <?php if (!empty($staffProfile)): ?>
                 <?= e($staffProfile['position']) ?> &nbsp;·&nbsp; <?= e($staffProfile['department']) ?>

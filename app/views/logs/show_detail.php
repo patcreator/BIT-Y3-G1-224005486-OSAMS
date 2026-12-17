@@ -15,8 +15,8 @@
             <tr><th>Module</th><td><span class="badge badge-navy"><?= e($log['module']) ?></span></td></tr>
             <tr><th>Action</th><td><code><?= e($log['action']) ?></code></td></tr>
             <tr><th>Description</th><td><?= e($log['description']) ?></td></tr>
-            <tr><th>IP Address</th><td><?= e($log['ip_address'] ?? '—') ?></td></tr>
-            <tr><th>User Agent</th><td><?= e($log['user_agent'] ?? '—') ?></td></tr>
+            <tr><th>IP Address</th><td><?= e($log['ip_address'] ?? '-') ?></td></tr>
+            <tr><th>User Agent</th><td><?= e($log['user_agent'] ?? '-') ?></td></tr>
         </table>
     </div>
 </div>

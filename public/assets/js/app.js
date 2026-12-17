@@ -1,5 +1,5 @@
 /**
- * ONLINE SCHOOL ALUMNI MANAGEMENT SYSTEM — Interactive Client Behavior
+ * ONLINE SCHOOL ALUMNI MANAGEMENT SYSTEM - Interactive Client Behavior
  * Vanilla JavaScript + jQuery (Zero frontend frameworks)
  */
 (function ($) {
@@ -145,8 +145,8 @@
                         '<tr><th>Module</th><td><span class="badge badge-navy">' + $('<div>').text(l.module).html() + '</span></td></tr>',
                         '<tr><th>Action Code</th><td><code>' + $('<div>').text(l.action).html() + '</code></td></tr>',
                         '<tr><th>Description</th><td>' + $('<div>').text(l.description).html() + '</td></tr>',
-                        '<tr><th>IP Address</th><td>' + $('<div>').text(l.ip_address || '—').html() + '</td></tr>',
-                        '<tr><th>User Agent</th><td class="text-small text-muted">' + $('<div>').text(l.user_agent || '—').html() + '</td></tr>',
+                        '<tr><th>IP Address</th><td>' + $('<div>').text(l.ip_address || '-').html() + '</td></tr>',
+                        '<tr><th>User Agent</th><td class="text-small text-muted">' + $('<div>').text(l.user_agent || '-').html() + '</td></tr>',
                         '</table>'
                     ].join('');
                     $body.html(html);

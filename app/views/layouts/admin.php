@@ -10,7 +10,7 @@ $initials = strtoupper(substr((string) ($authUser['full_name'] ?? 'A'), 0, 1));
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="<?= e(csrf_token()) ?>">
-    <title><?= e(($pageTitle ?? 'Administration') . ' — Admin Portal') ?></title>
+    <title><?= e(($pageTitle ?? 'Administration') . ' - Admin Portal') ?></title>
     <link rel="stylesheet" href="<?= e(asset('css/fontawesome.min.css')) ?>">
     <link rel="stylesheet" href="<?= e(asset('css/style.css')) ?>">
     <?php if (preg_match('/^#[0-9A-Fa-f]{6}$/', $accentColor) && strtoupper($accentColor) !== '#3B82F6'): ?>

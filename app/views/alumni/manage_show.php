@@ -91,7 +91,7 @@
                     <div class="form-group">
                         <label class="form-label">Assign / Change Linked Alumni User</label>
                         <select name="user_id" class="form-control">
-                            <option value="">— Unlink Account —</option>
+                            <option value="">- Unlink Account -</option>
                             <?php if (!empty($alumni['user_id'])): ?>
                                 <option value="<?= (int) $alumni['user_id'] ?>" selected>
                                     Current: @<?= e($alumni['linked_username']) ?>

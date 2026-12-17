@@ -65,7 +65,7 @@ class AlumniController extends Controller
         $unlinkedUsers = (new User())->getUnlinkedAlumniUsers();
 
         $this->view('alumni/manage_show', [
-            'pageTitle'     => 'Alumni Profile — ' . $alumni['full_name'],
+            'pageTitle'     => 'Alumni Profile - ' . $alumni['full_name'],
             'breadcrumbs'   => [
                 ['label' => 'Alumni Management', 'url' => $this->baseRoutePrefix()],
                 ['label' => $alumni['full_name']],

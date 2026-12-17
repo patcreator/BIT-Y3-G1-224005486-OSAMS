@@ -135,7 +135,7 @@
 
 <!-- Create Alumni Modal -->
 <div class="modal-backdrop" id="createAlumniModal">
-    <div class="modal-dialog">
+    <div class="modal-dialog" style="overflow:auto !important;">
         <div class="modal-header">
             <h3><i class="fa-solid fa-user-graduate"></i> Create Alumni Record</h3>
             <button type="button" class="modal-close" data-modal-close><i class="fa-solid fa-xmark"></i></button>
@@ -175,7 +175,7 @@
                     <div class="form-group full-width">
                         <label class="form-label">Link to Registered Alumni User Account (Optional)</label>
                         <select name="user_id" class="form-control">
-                            <option value="">— Leave Unlinked (Alumni has not signed up yet) —</option>
+                            <option value="">- Leave Unlinked (Alumni has not signed up yet) -</option>
                             <?php foreach ($unlinkedAlumniUsers as $uu): ?>
                                 <option value="<?= (int) $uu['user_id'] ?>">
                                     <?= e($uu['full_name']) ?> (@<?= e($uu['username']) ?> · <?= e($uu['email']) ?>)

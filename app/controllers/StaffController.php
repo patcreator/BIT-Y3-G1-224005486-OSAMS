@@ -54,7 +54,7 @@ class StaffController extends Controller
             : [];
 
         $this->view('staff/manage_show', [
-            'pageTitle'      => 'Staff Profile — ' . $staff['full_name'],
+            'pageTitle'      => 'Staff Profile - ' . $staff['full_name'],
             'breadcrumbs'    => [
                 ['label' => 'Staff Management', 'url' => '/admin/staff'],
                 ['label' => $staff['full_name']],
@@ -137,7 +137,7 @@ class StaffController extends Controller
             (new Notification())->notifyUser(
                 $userId,
                 'Staff Account Created',
-                "An administrator created your staff account ({$data['position']} — {$data['department']}).",
+                "An administrator created your staff account ({$data['position']} - {$data['department']}).",
                 'success',
                 '/portal/dashboard',
                 $adminId
@@ -223,7 +223,7 @@ class StaffController extends Controller
                 (new Notification())->notifyUser(
                     $uid,
                     'Staff Profile & Permissions Updated',
-                    "Your staff assignment ({$data['position']} — {$data['department']}) and portal permissions were updated by the Administrator.",
+                    "Your staff assignment ({$data['position']} - {$data['department']}) and portal permissions were updated by the Administrator.",
                     'info',
                     '/portal/dashboard',
                     $adminId
@@ -394,7 +394,7 @@ class StaffController extends Controller
                     $userModel->deleteUserSafely((int) $staff['user_id']);
                 }
             }
-            $this->logActivity('STAFF_DELETE', 'Staff', "Deleted staff record #{$staffId} ({$staff['full_name']} — {$staff['department']}).");
+            $this->logActivity('STAFF_DELETE', 'Staff', "Deleted staff record #{$staffId} ({$staff['full_name']} - {$staff['department']}).");
             $staffModel->commit();
         } catch (\Throwable $e) {
             $staffModel->rollBack();

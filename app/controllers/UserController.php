@@ -60,7 +60,7 @@ class UserController extends Controller
         unset($_SESSION['_admin_reset_link']);
 
         $this->view('admin/user_show', [
-            'pageTitle'          => 'Manage Account — ' . $target['full_name'],
+            'pageTitle'          => 'Manage Account - ' . $target['full_name'],
             'breadcrumbs'        => [
                 ['label' => 'User Accounts', 'url' => '/admin/users'],
                 ['label' => $target['full_name']],

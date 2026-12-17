@@ -12,7 +12,7 @@ $perms = $userPermissions ?? [];
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="<?= e(csrf_token()) ?>">
-    <title><?= e(($pageTitle ?? 'Portal') . ' — ' . $schoolName) ?></title>
+    <title><?= e(($pageTitle ?? 'Portal') . ' - ' . $schoolName) ?></title>
     <link rel="stylesheet" href="<?= e(asset('css/fontawesome.min.css')) ?>">
     <link rel="stylesheet" href="<?= e(asset('css/style.css')) ?>">
     <?php if (preg_match('/^#[0-9A-Fa-f]{6}$/', $accentColor) && strtoupper($accentColor) !== '#3B82F6'): ?>
@@ -210,7 +210,7 @@ $perms = $userPermissions ?? [];
         </main>
 
         <footer class="app-footer no-print">
-            <div>&copy; <?= date('Y') ?> <?= e($schoolName) ?> — <?= e($systemName) ?></div>
+            <div>&copy; <?= date('Y') ?> <?= e($schoolName) ?> - <?= e($systemName) ?></div>
             <div>CREATED BY NSHIMIYIMANA PATRICK &copy; All right reserved.</div>
         </footer>
     </div>

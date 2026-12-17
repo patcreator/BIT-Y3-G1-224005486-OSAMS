@@ -69,7 +69,7 @@ set_exception_handler(static function (\Throwable $e) use ($debugMode): void {
     if (is_file($errView)) {
         require $errView;
     } else {
-        echo '<h1>500 — Service Temporarily Unavailable</h1><p>Please try again shortly.</p>';
+        echo '<h1>500 - Service Temporarily Unavailable</h1><p>Please try again shortly.</p>';
     }
     exit;
 });

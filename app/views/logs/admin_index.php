@@ -89,7 +89,7 @@
                         <td><span class="badge badge-navy"><?= e($l['module']) ?></span></td>
                         <td><code class="text-small"><?= e($l['action']) ?></code></td>
                         <td class="text-small"><?= e(mb_strimwidth((string) $l['description'], 0, 80, '...')) ?></td>
-                        <td class="text-small text-muted"><?= e($l['ip_address'] ?? '—') ?></td>
+                        <td class="text-small text-muted"><?= e($l['ip_address'] ?? '-') ?></td>
                         <td>
                             <button type="button" class="btn btn-outline btn-sm js-view-log-detail"
                                     data-url="<?= e(url($routePrefix . '/' . $l['log_id'])) ?>">
